@@ -9111,11 +9111,11 @@ struct PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF  : public MonoBehav
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objectToPlace;
 	ARRaycastManager_tD9459374F0F5BD9E2E4A8A1C665E7F33F9C2EE44* ___raycastManager;
 	ARPlaneManager_t9DA6C512BDCFFBEE8B3DAA7170EB3BFFDE26A928* ___planeManager;
-	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* ___radarText;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___spawnedObject;
 	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___allColliders;
 	bool ___isMoveModeActive;
 	bool ___isLeftSideVisible;
+	String_t* ___lastRadarMessage;
 };
 struct SessionStateChangedEventUnit_tB622F7C1B352062C2D5D67A3EA1E1E6DBD910631  : public GlobalEventUnit_1_tFCC2A75C905819911151CA0BD2FEE0E3A24D5FE6
 {
@@ -12437,7 +12437,7 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable7050[2] =
 	0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable7052[8] = 
 {
-	static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___objectToPlace)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___raycastManager)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___planeManager)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___radarText)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___spawnedObject)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___allColliders)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___isMoveModeActive)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___isLeftSideVisible)),};
+	static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___objectToPlace)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___raycastManager)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___planeManager)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___spawnedObject)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___allColliders)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___isMoveModeActive)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___isLeftSideVisible)),static_cast<int32_t>(offsetof(PlaceObject_t69096E71B3AF67B110DC0077487F0BBDB8D9E1BF, ___lastRadarMessage)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable7053[3] = 
 {
 	static_cast<int32_t>(offsetof(AnatomySelector_tC828D00063B6EAE58DAB39029A15CEF310A34F70, ___debugText)),static_cast<int32_t>(offsetof(AnatomySelector_tC828D00063B6EAE58DAB39029A15CEF310A34F70, ___bottomPanel)),static_cast<int32_t>(offsetof(AnatomySelector_tC828D00063B6EAE58DAB39029A15CEF310A34F70, ___interactableLayer)),};

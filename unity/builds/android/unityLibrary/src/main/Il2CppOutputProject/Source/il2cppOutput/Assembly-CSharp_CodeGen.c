@@ -17,9 +17,11 @@ extern void PlaceObject_Update_mE52445879BBA344DEBFEDBF6CF23FEE92A059358 (void);
 extern void PlaceObject_HandleInput_m21D99FA5074B922274E8320AAC8223BB6F3265C7 (void);
 extern void PlaceObject_ToggleMoveMode_m00B8A6F389C82087DF9C09C1A1229C633561874F (void);
 extern void PlaceObject_SetPlanesActive_m57E33E1D667554E1D7B5EF81D5982B4CEB5B7C21 (void);
+extern void PlaceObject_ReceiveLayerIndexFromRN_m59B5E41C9501FD9A2C123BE1874DB38821D00412 (void);
 extern void PlaceObject_OnLayerDropdownChanged_m55C1E708ACADB4D40C0B2284DEE4D385D3B4B610 (void);
 extern void PlaceObject_SetSystemActive_m249EF4CAD6AA7C793166D9AEE00CFC7253180F3A (void);
 extern void PlaceObject_ToggleSplitView_mCC87E5A0472991E2FBF422A08FD16283BBE1EE51 (void);
+extern void PlaceObject_SendToReactNative_mD9CAAA3FB6F743B345C530E5361B123065ACC7CD (void);
 extern void PlaceObject__ctor_m73094142430E3C4071B1660682AB5867522D1510 (void);
 extern void AnatomySelector_Update_m102B1E50152395E5627767607098C62F3DBCFF84 (void);
 extern void AnatomySelector_SendBoneToAndroid_m1ED4BDD50A6941AD722EBF6B0B407996AF9B8413 (void);
@@ -60,16 +62,18 @@ extern void PerformanceManager_Awake_m253A0E5997475B52EE63CD23148591F1D4CC66A2 (
 extern void PerformanceManager__ctor_m02F25F226DFBEBAEE2238C0575DF132F0B68FFB5 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
-static Il2CppMethodPointer s_methodPointers[48] = 
+static Il2CppMethodPointer s_methodPointers[50] = 
 {
 	PlaceObject_Awake_mD6993E74BE76ED7E3B9AAA189F1B37638B7D2E70,
 	PlaceObject_Update_mE52445879BBA344DEBFEDBF6CF23FEE92A059358,
 	PlaceObject_HandleInput_m21D99FA5074B922274E8320AAC8223BB6F3265C7,
 	PlaceObject_ToggleMoveMode_m00B8A6F389C82087DF9C09C1A1229C633561874F,
 	PlaceObject_SetPlanesActive_m57E33E1D667554E1D7B5EF81D5982B4CEB5B7C21,
+	PlaceObject_ReceiveLayerIndexFromRN_m59B5E41C9501FD9A2C123BE1874DB38821D00412,
 	PlaceObject_OnLayerDropdownChanged_m55C1E708ACADB4D40C0B2284DEE4D385D3B4B610,
 	PlaceObject_SetSystemActive_m249EF4CAD6AA7C793166D9AEE00CFC7253180F3A,
 	PlaceObject_ToggleSplitView_mCC87E5A0472991E2FBF422A08FD16283BBE1EE51,
+	PlaceObject_SendToReactNative_mD9CAAA3FB6F743B345C530E5361B123065ACC7CD,
 	PlaceObject__ctor_m73094142430E3C4071B1660682AB5867522D1510,
 	AnatomySelector_Update_m102B1E50152395E5627767607098C62F3DBCFF84,
 	AnatomySelector_SendBoneToAndroid_m1ED4BDD50A6941AD722EBF6B0B407996AF9B8413,
@@ -111,16 +115,18 @@ static Il2CppMethodPointer s_methodPointers[48] =
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
 };
-static const int32_t s_InvokerIndices[48] = 
+static const int32_t s_InvokerIndices[50] = 
 {
 	7350,
 	7350,
 	7350,
 	7350,
 	5711,
+	5824,
 	5788,
 	3102,
 	7350,
+	5824,
 	7350,
 	7350,
 	5824,
@@ -166,7 +172,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	48,
+	50,
 	s_methodPointers,
 	0,
 	NULL,
