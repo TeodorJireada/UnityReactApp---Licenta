@@ -20,12 +20,16 @@ extern void PlaceObject_SetPlanesActive_m57E33E1D667554E1D7B5EF81D5982B4CEB5B7C2
 extern void PlaceObject_ReceiveLayerIndexFromRN_m59B5E41C9501FD9A2C123BE1874DB38821D00412 (void);
 extern void PlaceObject_OnLayerDropdownChanged_m55C1E708ACADB4D40C0B2284DEE4D385D3B4B610 (void);
 extern void PlaceObject_SetSystemActive_m249EF4CAD6AA7C793166D9AEE00CFC7253180F3A (void);
+extern void PlaceObject_SetShowSkeleton_m421532406E162099F240AA071979469D6A5F783C (void);
 extern void PlaceObject_ToggleSplitView_mCC87E5A0472991E2FBF422A08FD16283BBE1EE51 (void);
+extern void PlaceObject_RemoveModel_m5785CB7FA4F829FE6FB48B5C8797FFC2B3328BBB (void);
 extern void PlaceObject_SendToReactNative_mD9CAAA3FB6F743B345C530E5361B123065ACC7CD (void);
 extern void PlaceObject__ctor_m73094142430E3C4071B1660682AB5867522D1510 (void);
 extern void AnatomySelector_Update_m102B1E50152395E5627767607098C62F3DBCFF84 (void);
-extern void AnatomySelector_SendBoneToAndroid_m1ED4BDD50A6941AD722EBF6B0B407996AF9B8413 (void);
+extern void AnatomySelector_SendToReactNative_m5DB69A2D483D3AB4C71206C5FC9AD8D218FEAFDB (void);
 extern void AnatomySelector__ctor_m966F95F15F92E53B480390D4D6D89CA5825B607C (void);
+extern void ApplyCustomPlane_Start_m837947FFAE7288B3816F68F99486BCD965F98F1C (void);
+extern void ApplyCustomPlane__ctor_m89CBA632E20F2DBB0F7B2CE93F859809F851BC2A (void);
 extern void BottomSheetController_OnEnable_m0D5C0F0F88570F4E36B55E6D6ED7706B244267D3 (void);
 extern void BottomSheetController_OnGeometryChanged_m821A680F6C57E4E4260FB0C66EAF087FD2F48E28 (void);
 extern void BottomSheetController_ApplyTranslate_m483E41252FFEBACA30B6EEADE4B74C622358A316 (void);
@@ -62,7 +66,7 @@ extern void PerformanceManager_Awake_m253A0E5997475B52EE63CD23148591F1D4CC66A2 (
 extern void PerformanceManager__ctor_m02F25F226DFBEBAEE2238C0575DF132F0B68FFB5 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
-static Il2CppMethodPointer s_methodPointers[50] = 
+static Il2CppMethodPointer s_methodPointers[54] = 
 {
 	PlaceObject_Awake_mD6993E74BE76ED7E3B9AAA189F1B37638B7D2E70,
 	PlaceObject_Update_mE52445879BBA344DEBFEDBF6CF23FEE92A059358,
@@ -72,12 +76,16 @@ static Il2CppMethodPointer s_methodPointers[50] =
 	PlaceObject_ReceiveLayerIndexFromRN_m59B5E41C9501FD9A2C123BE1874DB38821D00412,
 	PlaceObject_OnLayerDropdownChanged_m55C1E708ACADB4D40C0B2284DEE4D385D3B4B610,
 	PlaceObject_SetSystemActive_m249EF4CAD6AA7C793166D9AEE00CFC7253180F3A,
+	PlaceObject_SetShowSkeleton_m421532406E162099F240AA071979469D6A5F783C,
 	PlaceObject_ToggleSplitView_mCC87E5A0472991E2FBF422A08FD16283BBE1EE51,
+	PlaceObject_RemoveModel_m5785CB7FA4F829FE6FB48B5C8797FFC2B3328BBB,
 	PlaceObject_SendToReactNative_mD9CAAA3FB6F743B345C530E5361B123065ACC7CD,
 	PlaceObject__ctor_m73094142430E3C4071B1660682AB5867522D1510,
 	AnatomySelector_Update_m102B1E50152395E5627767607098C62F3DBCFF84,
-	AnatomySelector_SendBoneToAndroid_m1ED4BDD50A6941AD722EBF6B0B407996AF9B8413,
+	AnatomySelector_SendToReactNative_m5DB69A2D483D3AB4C71206C5FC9AD8D218FEAFDB,
 	AnatomySelector__ctor_m966F95F15F92E53B480390D4D6D89CA5825B607C,
+	ApplyCustomPlane_Start_m837947FFAE7288B3816F68F99486BCD965F98F1C,
+	ApplyCustomPlane__ctor_m89CBA632E20F2DBB0F7B2CE93F859809F851BC2A,
 	BottomSheetController_OnEnable_m0D5C0F0F88570F4E36B55E6D6ED7706B244267D3,
 	BottomSheetController_OnGeometryChanged_m821A680F6C57E4E4260FB0C66EAF087FD2F48E28,
 	BottomSheetController_ApplyTranslate_m483E41252FFEBACA30B6EEADE4B74C622358A316,
@@ -115,64 +123,68 @@ static Il2CppMethodPointer s_methodPointers[50] =
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
 };
-static const int32_t s_InvokerIndices[50] = 
+static const int32_t s_InvokerIndices[54] = 
 {
-	7350,
-	7350,
-	7350,
-	7350,
-	5711,
-	5824,
-	5788,
+	7351,
+	7351,
+	7351,
+	7351,
+	5712,
+	5825,
+	5789,
 	3102,
-	7350,
-	5824,
-	7350,
-	7350,
-	5824,
-	7350,
-	7350,
-	5824,
-	5862,
-	5824,
-	5824,
-	5824,
-	5824,
-	5788,
-	7350,
-	7350,
-	5824,
-	5824,
-	7350,
-	5862,
-	5862,
-	5711,
-	5824,
-	7350,
-	7350,
-	7350,
-	7350,
-	7350,
-	7350,
-	3118,
-	7350,
-	7350,
-	7350,
-	7350,
-	7350,
+	5825,
+	7351,
+	5825,
+	5825,
+	7351,
+	7351,
+	5825,
+	7351,
+	7351,
+	7351,
+	7351,
+	5825,
+	5863,
+	5825,
+	5825,
+	5825,
+	5825,
+	5789,
+	7351,
+	7351,
+	5825,
+	5825,
+	7351,
+	5863,
+	5863,
+	5712,
+	5825,
+	7351,
+	7351,
+	7351,
+	7351,
+	7351,
+	7351,
+	3119,
+	7351,
+	7351,
+	7351,
+	7351,
+	7351,
 	1496,
-	7350,
-	7350,
-	7350,
-	7350,
-	10965,
-	7350,
+	7351,
+	7351,
+	7351,
+	7351,
+	10966,
+	7351,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	50,
+	54,
 	s_methodPointers,
 	0,
 	NULL,
